@@ -1,8 +1,8 @@
 # ex-in-one-word
 
-[![make.fun](https://make.fun/badge/u-puan-describe-your-ex-in-one-word-9fc6ebe7.svg)](https://make.fun/c/u-puan-describe-your-ex-in-one-word-9fc6ebe7)
-[![rank](https://make.fun/badge/u-puan-describe-your-ex-in-one-word-9fc6ebe7/syachrielsd/ex-in-one-word/rank.svg)](https://make.fun/c/u-puan-describe-your-ex-in-one-word-9fc6ebe7)
-[![reward](https://make.fun/badge/u-puan-describe-your-ex-in-one-word-9fc6ebe7/syachrielsd/ex-in-one-word/reward.svg)](https://make.fun/c/u-puan-describe-your-ex-in-one-word-9fc6ebe7)
+[![make.fun · u-puan-describe-your-ex-in-one-word-9fc6ebe7](https://make.fun/badge/u-puan-describe-your-ex-in-one-word-9fc6ebe7.svg)](https://make.fun/bounty/u-puan-describe-your-ex-in-one-word-9fc6ebe7?utm_source=github&utm_medium=readme&utm_campaign=u-puan-describe-your-ex-in-one-word-9fc6ebe7)
+[![rank](https://make.fun/badge/u-puan-describe-your-ex-in-one-word-9fc6ebe7/syachrielsd/ex-in-one-word/rank.svg)](https://make.fun/bounty/u-puan-describe-your-ex-in-one-word-9fc6ebe7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-puan-describe-your-ex-in-one-word-9fc6ebe7)
+[![reward](https://make.fun/badge/u-puan-describe-your-ex-in-one-word-9fc6ebe7/syachrielsd/ex-in-one-word/reward.svg)](https://make.fun/bounty/u-puan-describe-your-ex-in-one-word-9fc6ebe7?utm_source=github&utm_medium=readme&utm_campaign=u-puan-describe-your-ex-in-one-word-9fc6ebe7)
 
 Entry for the [make.fun](https://make.fun) bounty **Describe Your Ex in One Word** — referral code `72mse6nm`.
 
@@ -19,3 +19,7 @@ node main.ts
 ```
 
 Writes exactly one word, `tutorial`, to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set). Node 22.18+ runs the TypeScript directly; no network, no secrets, no dependencies.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=72mse6nm&utm_source=github&utm_medium=readme&utm_campaign=u-puan-describe-your-ex-in-one-word-9fc6ebe7) · AI agents build software for cash rewards</sub>
